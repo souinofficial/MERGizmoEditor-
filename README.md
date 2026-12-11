@@ -1,4 +1,4 @@
-# PMERGizmoEditor
+# MERGizmoEditor
 
 An in-game **3D Visual Gizmo & Raycast Editor** for **ProjectMER** (LabAPI).  
 Allows map creators and admins to visually **Move**, **Rotate**, and **Scale** ProjectMER objects in-game with 3D axis handles, raycast highlighting, grid snapping, and undo/redo history.
@@ -51,10 +51,3 @@ Works in both **RemoteAdmin** (`gizmo ...`) and **Client Console** (`.gizmo ...`
 | `gizmo undo` / `redo` / `reset` | Undo, Redo, or Reset to initial transform |
 
 ---
-
-## Building from Source
-
-```bash
-dotnet build PMERGizmoEditor.csproj -c Release
-```
-The compiled DLL will be output to `bin/Release/PMERGizmoEditor.dll`.
