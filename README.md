@@ -15,7 +15,7 @@ Allows map creators and admins to visually **Move**, **Rotate**, and **Scale** P
 - **Raycast Axis Highlighting:** Highlights the axis you are looking at in bright yellow and displays live coordinates, mode, and snap info in the HUD.
 - **Zero-Conflict Controls:**
   - **`E` Key (`InteractableToy`):** Look at any axis tip and press `E` to grab/drag; press `E` again anywhere to release and commit. Look at the white center cube and press `E` to cycle `MOVE → ROTATE → SCALE`.
-  - **Server-Specific Keybinds (`ESC → Server Settings → PMER Gizmo Editor`):** Bind custom keys for Toggle Gizmo, Grab/Release, Cycle Mode, Cycle Space, Undo, and Snap Step.
+  - **Server-Specific Keybinds (`ESC → Server Settings → PMER Gizmo Editor`):** Bind custom keys for Toggle Gizmo, Grab/Release, Cycle Mode, Cycle Space, Undo, and Snap Step. 
 - **Undo / Redo / Reset:** Full transform history stack per editing session.
 - **Room-Aware Math:** Automatically converts world-space deltas into room-local coordinates for `MapEditorObject`s inside facility rooms.
 
