@@ -3,8 +3,6 @@
 An in-game **3D Visual Gizmo & Raycast Editor** for **ProjectMER** (LabAPI).  
 Allows map creators and admins to visually **Move**, **Rotate**, and **Scale** ProjectMER objects in-game with 3D axis handles, raycast highlighting, grid snapping, and undo/redo history.
 
-**Author:** Fade  
-**Framework:** LabAPI + ProjectMER
 
 ---
 
